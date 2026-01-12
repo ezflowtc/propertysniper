@@ -1,0 +1,16 @@
+
+{
+  "name": "propertysniper-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^12.2.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "next-auth": "^4.10.3"
+  }
+}
